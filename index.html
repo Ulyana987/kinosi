@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FreshBite — доставка вкусной еды</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ========== Шапка ========== -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">Fresh<span>Bite</span></div>
+            <nav>
+                <ul class="nav">
+                    <li><a href="#catalog">Меню</a></li>
+                    <li><a href="#contact">Контакты</a></li>
+                    <li><button class="theme-toggle" id="themeToggle">🌙 Тёмная</button></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- ========== Hero ========== -->
+        <section class="hero">
+            <h1>Вкусная еда с доставкой</h1>
+            <p>Свежие ингредиенты, авторские рецепты, быстрая доставка. Закажи любимое блюдо прямо сейчас!</p>
+            <a href="#catalog" class="btn">Посмотреть меню →</a>
+        </section>
+
+        <!-- ========== Преимущества ========== -->
+        <div class="container">
+            <section class="benefits">
+                <div class="benefit-item">
+                    <div class="icon">🥘</div>
+                    <h3>Авторская кухня</h3>
+                    <p>Шеф‑повара с мировым опытом</p>
+                </div>
+                <div class="benefit-item">
+                    <div class="icon">🚀</div>
+                    <h3>Быстрая доставка</h3>
+                    <p>От 30 минут до двери</p>
+                </div>
+                <div class="benefit-item">
+                    <div class="icon">🌿</div>
+                    <h3>Свежие продукты</h3>
+                    <p>Только натуральные ингредиенты</p>
+                </div>
+                <div class="benefit-item">
+                    <div class="icon">💯</div>
+                    <h3>Гарантия качества</h3>
+                    <p>Возврат, если не понравилось</p>
+                </div>
+            </section>
+
+            <!-- ========== Каталог (все карточки в HTML) ========== -->
+            <section id="catalog">
+                <h2 class="section-title">Наше меню</h2>
+                <div class="catalog-grid" id="catalogGrid">
+                    <!-- Первые 4 – видимые -->
+                    <div class="product-card">
+                        <img src="борщ.webp" alt="Борщ">
+                        <div class="product-info">
+                            <h3>Борщ</h3>
+                            <p class="desc">Классический украинский борщ со сметаной и пампушками</p>
+                            <span class="price">390 ₽</span>
+                            <button>В корзину</button>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <img src="цезарь.webp" alt="Цезарь с курицей">
+                        <div class="product-info">
+                            <h3>Цезарь с курицей</h3>
+                            <p class="desc">Свежий салат с куриным филе, пармезаном и соусом</p>
+                            <span class="price">490 ₽</span>
+                            <button>В корзину</button>
+                            </div>
+                    </div>
+                    <div class="product-card">
+                        <img src="паста.webp" alt="Паста Карбонара">
+                        <div class="product-info">
+                            <h3>Паста Карбонара</h3>
+                            <p class="desc">Спагетти с беконом, яйцом и сыром пекорино</p>
+                            <span class="price">550 ₽</span>
+                            <button>В корзину</button>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <img src="пицца.webp" alt="Пицца Маргарита">
+                        <div class="product-info">
+                            <h3>Пицца Маргарита</h3>
+                            <p class="desc">Тонкое тесто, моцарелла, томатный соус и базилик</p>
+                            <span class="price">620 ₽</span>
+                            <button>В корзину</button>
+                        </div>
+                    </div>
+                    <!-- Дополнительные 4 – скрыты с классом hidden -->
+                    <div class="product-card hidden">
+                        <img src="стейк.webp" alt="Стейк Рибай">
+                        <div class="product-info">
+                            <h3>Стейк Рибай</h3>
+                            <p class="desc">Сочный стейк из мраморной говядины с трюфельным маслом</p>
+                            <span class="price">1 490 ₽</span>
+                            <button>В корзину</button>
+                        </div>
+                    </div>
+                    <div class="product-card hidden">
+                        <img src="чизкейк.webp" alt="Чизкейк Нью-Йорк">
+                        <div class="product-info">
+                            <h3>Чизкейк Нью-Йорк</h3>
+                            <p class="desc">Нежный сливочный чизкейк с ягодным соусом</p>
+                            <span class="price">350 ₽</span>
+                            <button>В корзину</button>
+                        </div>
+                    </div>
+                    <div class="product-card hidden">
+                        <img src="том ям.webp" alt="Том Ям с креветками">
+                        <div class="product-info">
+                            <h3>Том Ям с креветками</h3>
+                            <p class="desc">Острый тайский суп на кокосовом молоке</p>
+                            <span class="price">690 ₽</span>
+                            <button>В корзину</button>
+                        </div>
+                    </div>
+                    <div class="product-card hidden">
+                        <img src="i.webp" alt="Бургер с двойной котлетой">
+                        <div class="product-info">
+                            <h3>Бургер с двойной котлетой</h3>
+                            <p class="desc">Говяжья котлета, сыр чеддер, карамелизированный лук</p>
+                            <span class="price">520 ₽</span>
+                            <button>В корзину</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="more-btn-wrapper">
+                    <button class="btn" id="showMoreBtn">Показать ещё →</button>
+                </div>
+            </section>
+
+            <!-- ========== Форма обратной связи ========== -->
+            <section id="contact" style="margin: 60px 0;">
+                <div class="contact-form">
+                    <h2>Свяжитесь с нами</h2>
+                    <form id="feedbackForm" novalidate>
+                        <div class="form-group">
+                            <label for="name">Ваше имя</label>
+                            <input type="text" id="name" name="name" placeholder="Иван Иванов" required>
+                            <div class="error-msg">Пожалуйста, введите имя</div>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="ivan@example.com" required>
+                            <div class="error-msg">Введите корректный email</div>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Сообщение</label>
+                            <textarea id="message" name="message" placeholder="Ваш заказ или вопрос..." required></textarea>
+                            <div class="error-msg">Пожалуйста, напишите сообщение</div>
+                        </div>
+                        <button type="submit" class="btn">Отправить</button>
+                    </form>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- ========== Footer ========== -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2025 FreshBite. Все права защищены.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
